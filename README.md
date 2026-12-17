@@ -1,37 +1,29 @@
-<p>
-  <b>My contacts:</b>
-  <br>
-  <a href="mailto:pickle@ashikov.ru">
-    <img src="https://img.shields.io/badge/-Gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail Badge">
-  </a>
-  <a href="https://t.me/it_heisenberg">
-    <img src="https://img.shields.io/badge/-telegram-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Badge">
-  </a>
-  <a href="https://twitter.com/it_heisenberg">
-    <img src="https://img.shields.io/badge/-Twitter-1d9bf0?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge">
-  </a>
-  <a href="https://linkedin.com/in/ashikovroman">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Twitter Badge">
-  </a>
-</p>
+<a href="https://ashikov.ru/en/"><img src="assets/night-shift.gif" width="100%" alt="Roman Ashikov — DevOps Team Lead"></a>
 
+<p>I lead a DevOps team at <strong>BFT</strong>. By day, I use Git to manage infrastructure. After hours, I use it to save fictional worlds.</p>
 
-<!--
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=ashikov&show_icons=true)](https://github.com/ashikov)
+<p><code>Linux</code> <code>Kubernetes</code> <code>GitLab CI</code> <code>GitOps</code> <code>Python</code></p>
 
+<h2>Side quests</h2>
 
-**ashikov/ashikov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>🎲 <a href="https://github.com/ashikov/rpg-starter-kit">RPG Starter Kit</a></strong><br><br>
+Keep a ChatGPT campaign going across chats with Markdown saves in Git.<br><br>
+<a href="https://github.com/ashikov/rpg-starter-kit/releases/latest">Get the kit ↗</a>
+</td>
+<td width="50%" valign="top">
+<strong>💎 <a href="https://github.com/ashikov/gemcraft-chasing-shadows-ru">GemCraft: Chasing Shadows</a></strong><br><br>
+A Russian fan translation for the Steam game, with a Windows installer.<br><br>
+<a href="https://github.com/ashikov/gemcraft-chasing-shadows-ru/releases">Get the preview ↗</a>
+</td>
+</tr>
+</table>
 
-🔭 I’m currently working at BFT
+<p>Engineering notes on <a href="https://ashikov.ru/en/notes/">ashikov.ru</a> · <a href="https://ashikov.ru/notes/">На русском</a></p>
 
-⚡ Fun fact: I make Korean carrot salad very quickly
+<pre><code>$ time make korean-carrot-salad
+real    suspiciously fast 🥕</code></pre>
+
+<p><a href="mailto:pickle@ashikov.ru">Email</a> · <a href="https://t.me/it_heisenberg">Telegram</a> · <a href="https://linkedin.com/in/ashikovroman">LinkedIn</a> · <a href="https://twitter.com/it_heisenberg">X / Twitter</a></p>
